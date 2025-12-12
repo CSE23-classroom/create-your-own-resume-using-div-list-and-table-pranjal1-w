@@ -1,0 +1,74 @@
+<html>
+<head>
+<title>responsive grid layout</title>
+<style>
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: grey;
+      padding: 20px;
+    }
+
+
+.grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 20px;
+    }
+.card {
+background: blue;
+border-radius: 8px;
+box-shadow: 0 4px 6px ;
+padding: 16px;
+text-align: center;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: white;
+      margin: 4px ;
+    }
+@media (max-width: 1024px) {
+      .grid {
+        grid-template-columns: repeat(4, 1fr);
+}
+}
+
+
+
+
+</style>
+</head>
+<body>
+<h2>responsive grid</h2>
+<div class="grid">
+    <div class="card">
+<h3>class 1</h3>
+      <p>c1</p>
+      
+    </div>
+<div class="card">
+           <h3>class 2</h3>
+      <p>c2</p>
+      
+    </div>
+
+<div class="card">
+      
+      <h3>class 3</h3>
+      <p>c3</p>
+      
+    </div>
+
+<div class="card">
+      
+      <h3>class 4</h3>
+      <p>c4</p>
+      
+</body>
+</html>
